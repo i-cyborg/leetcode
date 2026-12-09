@@ -1,2 +1,2 @@
 ﻿# LeetCode Solutions
-Collection of my personal python scripts to solve Leetcode problems.
+Collection of my personal python scripts for solving Leetcode problems.
